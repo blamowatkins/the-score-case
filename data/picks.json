@@ -1,0 +1,114 @@
+[
+  {
+    "id": "fulham-brentford",
+    "league": "Premier League",
+    "kickoff": "2026-12-12T10:00:00-05:00",
+    "teamA": "Fulham",
+    "teamB": "Brentford",
+    "scoreA": 1,
+    "scoreB": 1,
+    "title": "The pregame case",
+    "reason": "We picked a draw in the west London derby.",
+    "swing": "Which team gets the second ball around its No. 9?",
+    "video": "8I-v72otRsA",
+    "source": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december",
+    "edition": "2026-12-12",
+    "final": {
+      "a": 0,
+      "b": 2,
+      "source": "https://www.brentfordfc.com/en/matches/mens/fixtures"
+    }
+  },
+  {
+    "id": "ipswich-newcastle",
+    "league": "Premier League",
+    "kickoff": "2026-12-12T10:00:00-05:00",
+    "teamA": "Ipswich",
+    "teamB": "Newcastle",
+    "scoreA": 1,
+    "scoreB": 2,
+    "title": "The pregame case",
+    "reason": "We backed Newcastle to win away, but by only one goal.",
+    "swing": "Can Newcastle create enough against a deeper block?",
+    "video": "8I-v72otRsA",
+    "source": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december",
+    "edition": "2026-12-12",
+    "final": {
+      "a": 0,
+      "b": 3,
+      "source": "https://www.newcastleunited.com/en/news/ipswich-town-a-2627-report"
+    }
+  },
+  {
+    "id": "liverpool-leeds",
+    "league": "Premier League",
+    "kickoff": "2026-12-12T10:00:00-05:00",
+    "teamA": "Liverpool",
+    "teamB": "Leeds",
+    "scoreA": 2,
+    "scoreB": 1,
+    "title": "The pregame case",
+    "reason": "We picked Liverpool to edge Leeds at Anfield.",
+    "swing": "Can Leeds break Liverpool’s first press and attack before the reset?",
+    "video": "8I-v72otRsA",
+    "source": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december",
+    "edition": "2026-12-12",
+    "final": {
+      "a": 0,
+      "b": 0,
+      "source": "https://www.leedsunited.com/en/news/full-time-report-as-leeds-united-and-liverpool-draw-0-0-at-anfield"
+    }
+  },
+  {
+    "id": "man-city-chelsea",
+    "league": "Premier League",
+    "kickoff": "2026-12-12T12:30:00-05:00",
+    "teamA": "Man City",
+    "teamB": "Chelsea",
+    "scoreA": 2,
+    "scoreB": 1,
+    "title": "The pregame case",
+    "reason": "We gave City a one-goal edge at home.",
+    "swing": "Can Chelsea turn a City turnover into a clear chance quickly?",
+    "video": "8I-v72otRsA",
+    "source": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december",
+    "edition": "2026-12-12",
+    "final": null
+  },
+  {
+    "id": "2026-12-10-nfl-min-ne",
+    "league": "NFL",
+    "kickoff": "2026-12-11T01:15:00Z",
+    "teamA": "Vikings",
+    "teamB": "Patriots",
+    "scoreA": 21,
+    "scoreB": 17,
+    "title": "Can New England Win Without Drake Maye?",
+    "reason": "With Drake Maye out, Minnesota has the edge in a game where New England may struggle to create big passing plays.",
+    "swing": "If New England keeps the chains moving on the ground and wins the turnover battle, this can go the other way.",
+    "video": "9vVRoZqyRYE",
+    "source": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season",
+    "edition": "2026-12-10",
+    "final": null
+  },
+  {
+    "id": "2026-12-11-nba-cup-bos-sas",
+    "league": "NBA Cup",
+    "kickoff": "2026-12-12T01:00:00Z",
+    "teamA": "Celtics",
+    "teamB": "Spurs",
+    "scoreA": 112,
+    "scoreB": 109,
+    "title": "Can Boston Shoot Its Way Past the Spurs?",
+    "reason": "Boston gets a one-possession edge if it can move the ball quickly enough to create clean perimeter looks.",
+    "swing": "If San Antonio controls the glass and Victor Wembanyama can protect the rim without leaving shooters open, the Spurs could flip the pick.",
+    "edition": "2026-12-10",
+    "source": "https://www.nba.com/game/0062600001",
+    "final": {
+      "a": 94,
+      "b": 84,
+      "source": "https://www.nba.com/game/0062600001"
+    },
+    "video": "JxnsXm2mTZQ"
+  }
+]
