@@ -24,12 +24,46 @@ function piece(p){
  if(p.video)card.append(link('Comment or react on YouTube','https://youtu.be/'+p.video,'btn'));
  return card;
 }
+const acc=el('section',null,'card');
+acc.id='pick-accuracy';
+grid.before(acc);
+function renderAccuracy(picks,total,outcomes,exact){
+ const meter=(name,right)=>{
+  const p=el('p'),bar=el('progress');
+  bar.max=total||1;bar.value=right;bar.setAttribute('aria-label',name);
+  p.append(el('strong',name+': '+(total?right+'/'+total:'not graded yet')),el('br'),bar);
+  return p;
+ };
+ const wrap=el('div'),table=el('table'),head=el('thead'),body=el('tbody'),headers=el('tr');
+ wrap.style.overflowX='auto';wrap.tabIndex=0;wrap.setAttribute('role','region');wrap.setAttribute('aria-label','Match-by-match pick accuracy');
+ table.style.width='100%';table.style.borderCollapse='collapse';
+ const cell=(tag,v,scope)=>{
+  const x=el(tag);if(scope)x.scope=scope;
+  x.style.padding='.65rem .55rem';x.style.textAlign='left';x.style.borderBottom='1px solid rgba(180,190,210,.3)';
+  x.append(v);return x;
+ };
+ ['Match (home first)','Pick','Final','Winner/draw','Exact score'].forEach(x=>headers.append(cell('th',x,'col')));
+ head.append(headers);
+ const grade=(right)=>el('strong',right?'Right':'Wrong');
+ for(const p of picks){
+  const f=p.final,row=el('tr');
+  row.append(cell('th',p.teamA+' vs '+p.teamB,'row'),cell('td',p.scoreA+'–'+p.scoreB),
+   cell('td',f?link(f.a+'–'+f.b,f.source):'Pending'),
+   cell('td',f?grade(Math.sign(p.scoreA-p.scoreB)===Math.sign(f.a-f.b)):'Not graded'),
+   cell('td',f?grade(p.scoreA===f.a&&p.scoreB===f.b):'Not graded'));
+  body.append(row);
+ }
+ table.append(head,body);wrap.append(table);
+ acc.replaceChildren(el('h3','Pick accuracy'),meter('Correct winner or draw',outcomes),meter('Correct exact score',exact),
+  el('p','Only verified finals count. The original picks stay locked.'),wrap);
+}
 let available=[];
 function show(){
  const found=available.filter(p=>p.edition===edition.value);
  const finals=found.filter(p=>p.final);
  const outcomes=finals.filter(p=>Math.sign(p.scoreA-p.scoreB)===Math.sign(p.final.a-p.final.b)).length;
  const exact=finals.filter(p=>p.scoreA===p.final.a&&p.scoreB===p.final.b).length;
+ renderAccuracy(found,finals.length,outcomes,exact);
  grid.replaceChildren(...found.map(piece));
  notice.textContent=finals.length
   ? `${finals.length} of ${found.length} finals verified · Outcomes: ${outcomes}/${finals.length} · Exact scores: ${exact}/${finals.length}`
