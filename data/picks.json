@@ -73,7 +73,11 @@
     "video": "8I-v72otRsA",
     "source": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december",
     "edition": "2026-12-12",
-    "final": null
+    "final": {
+      "a": 3,
+      "b": 3,
+      "source": "https://www.skysports.com/football/manchester-city-vs-chelsea/559592"
+    }
   },
   {
     "id": "2026-12-10-nfl-min-ne",
