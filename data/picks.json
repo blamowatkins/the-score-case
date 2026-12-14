@@ -13,7 +13,11 @@
     "swing": "If Bournemouth create chances from regains before Arsenal establish control, a draw is live.",
     "source": "https://www.premierleague.com/en/news/4790209",
     "edition": "2026-12-13",
-    "final": null,
+    "final": {
+      "a": 4,
+      "b": 1,
+      "source": "https://www.premierleague.com/en/news/4794686/highlights-4-1-arsenal-bournemouth"
+    },
     "video": "XE0-oF7MnZY"
   },
   {
@@ -30,7 +34,11 @@
     "swing": "If Cincinnati finishes the drives Ja’Marr Chase creates, Burrow can flip it.",
     "source": "https://www.chiefs.com/game-day/2026/reg-week14/chiefs-at-bengals/",
     "edition": "2026-12-13",
-    "final": null,
+    "final": {
+      "a": 30,
+      "b": 20,
+      "source": "https://www.chiefs.com/game-day/2026/reg-week14/chiefs-at-bengals/"
+    },
     "video": "IatXCoaKzVs"
   },
   {
@@ -47,7 +55,11 @@
     "swing": "If Palace get ahead and United have to break down a compact defense, a draw becomes more plausible.",
     "source": "https://www.manutd.com/en/news/how-to-watch-and-follow-crystal-palace-v-united-13-dec",
     "edition": "2026-12-13",
-    "final": null,
+    "final": {
+      "a": 2,
+      "b": 1,
+      "source": "https://www.cpfc.co.uk/match/2645338/men/premier-league/2026-27/crystal-palace-vs-manchester-united-2026-12-13/"
+    },
     "video": "9ctji3lMpAM"
   },
   {
@@ -64,7 +76,11 @@
     "swing": "If Osasuna reach halftime level without giving up clear chances, don't assume a second Madrid goal.",
     "source": "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/real-madrid-osasuna-ultimo-partido-del-ano-en-el-bernabeu-13-12-2026",
     "edition": "2026-12-13",
-    "final": null,
+    "final": {
+      "a": 5,
+      "b": 0,
+      "source": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-madrid-osasuna-j16-liga-13-12-2026"
+    },
     "video": "Gdzh9cvqt2A"
   },
   {
