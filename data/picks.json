@@ -97,7 +97,11 @@
     "swing": "If Green Bay take the lead and Jordan Love hits explosive passes, the home team can flip it.",
     "source": "https://www.nfl.com/schedules/2026/by-team/buffalo-bills",
     "edition": "2026-12-13",
-    "final": null,
+    "final": {
+      "a": 37,
+      "b": 40,
+      "source": "https://www.nfl.com/games/bills-at-packers-2026-reg-14"
+    },
     "video": "oCLOJLGQKqQ"
   },
   {
