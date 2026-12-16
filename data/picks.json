@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-16-efl-cry-sun",
+    "sport": "soccer",
+    "league": "Carabao Cup",
+    "kickoff": "2026-12-16T19:30:00Z",
+    "teamA": "Crystal Palace",
+    "teamB": "Sunderland",
+    "scoreA": 2,
+    "scoreB": 1,
+    "title": "Crystal Palace vs. Sunderland (90 minutes)",
+    "reason": "Palace at home have the edge against a Sunderland midfield missing Xhaka and Le Fée.",
+    "swing": "If Chris Rigg or another Sunderland outlet plays through the first pressure, Palace can be caught in transition.",
+    "source": "https://www.efl.com/news/2026/december/14/carabao-cup-quarter-final--pre-match-stat-pack/",
+    "edition": "2026-12-16"
+  },
+  {
+    "id": "2026-12-16-efl-liv-bou",
+    "sport": "soccer",
+    "league": "Carabao Cup",
+    "kickoff": "2026-12-16T20:00:00Z",
+    "teamA": "Liverpool",
+    "teamB": "Bournemouth",
+    "scoreA": 2,
+    "scoreB": 1,
+    "title": "Liverpool vs. Bournemouth (90 minutes)",
+    "reason": "Liverpool get a narrow home edge if a runner gets ahead of the receiver between the lines.",
+    "swing": "If Bournemouth turn regains into chances before Liverpool can reset, rotation could make this tighter.",
+    "source": "https://www.liverpoolfc.com/news/liverpool-v-bournemouth-carabao-cup-team-news",
+    "edition": "2026-12-16"
+  },
+  {
     "id": "2026-12-13-epl-ars-bou",
     "sport": "soccer",
     "league": "Premier League",
