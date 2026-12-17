@@ -13,7 +13,12 @@
     "swing": "If Chris Rigg or another Sunderland outlet plays through the first pressure, Palace can be caught in transition.",
     "source": "https://www.efl.com/news/2026/december/14/carabao-cup-quarter-final--pre-match-stat-pack/",
     "edition": "2026-12-16",
-    "video": "-0n-a2c-hMQ"
+    "video": "-0n-a2c-hMQ",
+    "final": {
+      "a": 1,
+      "b": 0,
+      "source": "https://www.cpfc.co.uk/news/match-reports/report-highlights-palace-sunderland-carabao-cup-december-2026/"
+    }
   },
   {
     "id": "2026-12-16-efl-liv-bou",
@@ -29,7 +34,12 @@
     "swing": "If Bournemouth turn regains into chances before Liverpool can reset, rotation could make this tighter.",
     "source": "https://www.liverpoolfc.com/news/liverpool-v-bournemouth-carabao-cup-team-news",
     "edition": "2026-12-16",
-    "video": "-0n-a2c-hMQ"
+    "video": "-0n-a2c-hMQ",
+    "final": {
+      "a": 4,
+      "b": 2,
+      "source": "https://www.liverpoolfc.com/news/match-report-reds-move-into-carabao-cup-semis-with-win-over-bournemouth"
+    }
   },
   {
     "id": "2026-12-13-epl-ars-bou",
