@@ -13,7 +13,12 @@
     "swing": "If Spurs get their first pass out cleanly and keep Liverpool shooting from distance, a draw comes into play.",
     "source": "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures/",
     "edition": "2026-12-18",
-    "video": "NQGYHWTxoFc"
+    "video": "NQGYHWTxoFc",
+    "final": {
+      "a": 2,
+      "b": 1,
+      "source": "https://www.liverpoolfc.com/news/liverpool-2-1-tottenham-hotspur-match-report-premier-league"
+    }
   },
   {
     "id": "2026-12-19-epl-mci-hul",
@@ -29,7 +34,12 @@
     "swing": "If Hull can keep an outlet and play through the first press, the margin shrinks.",
     "source": "https://www.premierleague.com/en/news/4797095/ten-key-questions-for-matchweek-16s-fixtures/",
     "edition": "2026-12-18",
-    "video": "NQGYHWTxoFc"
+    "video": "NQGYHWTxoFc",
+    "final": {
+      "a": 2,
+      "b": 1,
+      "source": "https://www.mancity.com/news/mens/manchester-city-v-hull-city-match-report-19-december-63933288"
+    }
   },
   {
     "id": "2026-12-20-epl-ars-mun",
