@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-22-nba-okc-det",
+    "sport": "nba",
+    "league": "NBA",
+    "kickoff": "2026-12-22T20:00:00-05:00",
+    "teamA": "Thunder",
+    "teamB": "Pistons",
+    "scoreA": 113,
+    "scoreB": 105,
+    "title": "Oklahoma City vs Detroit — pregame editorial pick",
+    "reason": "OKC has won four of its last five; Shai’s creation against Detroit and home court tip the forecast despite both teams’ injuries.",
+    "swing": "Detroit’s top-four defense can flip the pick by forcing turnovers and keeping the Thunder’s secondary scorers from converting the next pass.",
+    "source": "https://www.nba.com/news/starting-5-december-22-2026",
+    "edition": "2026-12-22",
+    "video": "EK9PZGUszHQ"
+  },
+  {
     "id": "2026-12-20-nfl-bal-pit",
     "sport": "nfl",
     "league": "NFL",
