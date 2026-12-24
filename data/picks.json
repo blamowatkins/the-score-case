@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-24-nfl-hou-phi",
+    "sport": "nfl",
+    "league": "NFL",
+    "kickoff": "2026-12-24T20:15:00-05:00",
+    "teamA": "Eagles",
+    "teamB": "Texans",
+    "scoreA": 17,
+    "scoreB": 23,
+    "title": "Christmas Eve: Can Houston end Philadelphia’s winning streak in the series?",
+    "reason": "Houston averages 253.9 passing yards and allows 21.1 points per game, compared with Philadelphia’s 173.7 passing yards and 26.1 allowed. Tanner McKee starts for the Eagles, with Saquon Barkley on IR.",
+    "swing": "Philadelphia can turn the game by protecting McKee and forcing Houston’s 31st-ranked rushing offense into long third downs. Houston’s Will Anderson Jr. against Jordan Mailata is the key matchup.",
+    "source": "https://media.nfl.com/content/dam/communications/football-communications/2026/capsules/Week%2016%20Capsules.pdf#page=1",
+    "edition": "2026-12-24"
+  },
+  {
     "id": "2026-12-26-epl-avl-lee",
     "sport": "soccer",
     "league": "Premier League",
