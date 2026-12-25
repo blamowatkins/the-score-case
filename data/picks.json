@@ -32,7 +32,12 @@
     "reason": "Boston can limit Miami’s fast-break scoring while exploiting its vulnerable perimeter defense.",
     "swing": "Miami’s Giannis-led transition attack could turn early misses and turnovers into a lead.",
     "source": "https://www.nba.com/news/10-numbers-to-know-for-nba-on-christmas-day-2026",
-    "edition": "2026-12-25"
+    "edition": "2026-12-25",
+    "final": {
+      "a": 131,
+      "b": 85,
+      "source": "https://www.nba.com/game/mia-vs-bos-0022600011/box-score"
+    }
   },
   {
     "id": "2026-12-25-nba-phi-lal",
@@ -92,7 +97,12 @@
     "reason": "Chicago’s 11–3 record and Caleb Williams’ return since their first meeting give the home side a narrow edge.",
     "swing": "Green Bay’s strong passing offense can exploit Chicago’s depleted secondary.",
     "source": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
-    "edition": "2026-12-25"
+    "edition": "2026-12-25",
+    "final": {
+      "a": 21,
+      "b": 19,
+      "source": "https://www.packers.com/news/in-game-updates-week-16-bears-2026"
+    }
   },
   {
     "id": "2026-12-25-nfl-buf-den",
