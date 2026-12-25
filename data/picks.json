@@ -12,7 +12,12 @@
     "reason": "San Antonio’s huge positive per-possession margin with Wembanyama on court makes its defense the deciding factor.",
     "swing": "Fox is out; if New York creates scoring chances during Wembanyama’s rests and Towns sustains his efficient scoring, the Knicks can win.",
     "source": "https://www.nba.com/news/10-numbers-to-know-for-nba-on-christmas-day-2026",
-    "edition": "2026-12-25"
+    "edition": "2026-12-25",
+    "final": {
+      "a": 91,
+      "b": 93,
+      "source": "https://www.nba.com/game/sas-vs-nyk-0022600010/box-score"
+    }
   },
   {
     "id": "2026-12-25-nba-mia-bos",
