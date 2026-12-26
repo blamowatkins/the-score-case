@@ -52,7 +52,12 @@
     "reason": "Dončić is out, while James is probable; Philadelphia’s strong late-game record gives it the edge despite Embiid’s absence.",
     "swing": "If James cannot play or the Lakers manufacture efficient possessions without Luka, the home team has a route to victory.",
     "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_07_00AM.pdf#page=2",
-    "edition": "2026-12-25"
+    "edition": "2026-12-25",
+    "final": {
+      "a": 104,
+      "b": 126,
+      "source": "https://www.nba.com/game/phi-vs-lal-0022600012/box-score"
+    }
   },
   {
     "id": "2026-12-25-nba-okc-min",
@@ -67,7 +72,12 @@
     "reason": "Minnesota’s league-leading three-point accuracy and home floor give it a narrow edge against injury-hit Oklahoma City.",
     "swing": "Edwards remains out; Shai can still decide the game if OKC’s interior advantage offsets Minnesota’s shooting.",
     "source": "https://www.nba.com/news/10-numbers-to-know-for-nba-on-christmas-day-2026",
-    "edition": "2026-12-25"
+    "edition": "2026-12-25",
+    "final": {
+      "a": 107,
+      "b": 114,
+      "source": "https://www.nba.com/game/okc-vs-min-0022600013/box-score"
+    }
   },
   {
     "id": "2026-12-25-nba-den-gsw",
@@ -117,7 +127,12 @@
     "reason": "Josh Allen’s dual-threat play gives Buffalo a slight edge in the matchup of AFC contenders.",
     "swing": "Denver’s home advantage and ability to pressure Buffalo into mistakes can reverse the result.",
     "source": "https://www.nfl.com/news/nfl-christmas-slate-two-must-know-storylines-for-each-holiday-game",
-    "edition": "2026-12-25"
+    "edition": "2026-12-25",
+    "final": {
+      "a": 20,
+      "b": 24,
+      "source": "https://www.buffalobills.com/game-day/2026/reg-week16/bills-at-broncos/scoring-summary"
+    }
   },
   {
     "id": "2026-12-25-nfl-lar-sea",
