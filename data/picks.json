@@ -312,7 +312,12 @@
     "reason": "City's quality gives a narrow edge, but Newcastle just won 4–1 at Brentford and cannot be discounted.",
     "swing": "Haaland may be rotated over the festive period; a depleted City front line or Newcastle's early pressure could produce a draw.",
     "source": "https://www.premierleague.com/en/news/4803742/predicted-line-ups-for-premier-league-teams-matchweek-17",
-    "edition": "2026-12-24"
+    "edition": "2026-12-24",
+    "final": {
+      "a": 1,
+      "b": 2,
+      "source": "https://www.premierleague.com/en/match/2645363/newcastle-united-vs-manchester-city"
+    }
   },
   {
     "id": "2026-12-27-epl-cov-che",
