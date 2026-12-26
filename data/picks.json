@@ -292,7 +292,12 @@
     "reason": "Liverpool are fourth on 29 points and Hull have full-back injury concerns; the Reds can exploit wide space.",
     "swing": "Van Dijk is doubtful and Araujo suspended. Hull's counterattacks could punish an unsettled Liverpool defense.",
     "source": "https://www.premierleague.com/en/news/4803742/predicted-line-ups-for-premier-league-teams-matchweek-17",
-    "edition": "2026-12-24"
+    "edition": "2026-12-24",
+    "final": {
+      "a": 1,
+      "b": 1,
+      "source": "https://www.premierleague.com/en/match/2645360"
+    }
   },
   {
     "id": "2026-12-26-epl-new-mci",
