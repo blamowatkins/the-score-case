@@ -92,7 +92,12 @@
     "reason": "Jokić and Murray can create efficient offense against a Golden State defense struggling more than usual; Curry is questionable.",
     "swing": "Golden State has won both previous meetings and is strong at home; a healthy Curry could swing the pick.",
     "source": "https://www.nba.com/news/10-numbers-to-know-for-nba-on-christmas-day-2026",
-    "edition": "2026-12-25"
+    "edition": "2026-12-25",
+    "final": {
+      "a": 108,
+      "b": 116,
+      "source": "https://www.nba.com/game/den-vs-gsw-0022600014/blueprint"
+    }
   },
   {
     "id": "2026-12-25-nfl-gb-chi",
@@ -147,7 +152,12 @@
     "reason": "Seattle’s recent rushing improvement and Darnold’s recent ball security support a home win with Adams ruled out for LA.",
     "swing": "If the Rams control the clock on the ground and produce pressure without blitzing, Seattle could be held down.",
     "source": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season",
-    "edition": "2026-12-25"
+    "edition": "2026-12-25",
+    "final": {
+      "a": 20,
+      "b": 13,
+      "source": "https://www.seahawks.com/game-day/2026/reg-week16/seahawks-vs-rams/"
+    }
   },
   {
     "id": "2026-12-24-nfl-hou-phi",
