@@ -347,7 +347,12 @@
     "reason": "Chelsea have a route back to scoring with Cole Palmer and Joao Pedro available as options after returning Monday.",
     "swing": "Coventry's compact shape earned a draw at Bournemouth; Chelsea's suspended Levi Colwill adds danger on the counter.",
     "source": "https://www.premierleague.com/en/news/4803742/predicted-line-ups-for-premier-league-teams-matchweek-17",
-    "edition": "2026-12-24"
+    "edition": "2026-12-24",
+    "final": {
+      "a": 1,
+      "b": 3,
+      "source": "https://www.premierleague.com/en/match/2645356/coventry-city-vs-chelsea/overview"
+    }
   },
   {
     "id": "2026-12-27-epl-mun-nfo",
