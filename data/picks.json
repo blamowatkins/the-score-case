@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-27-nfl-cle-bal",
+    "sport": "nfl",
+    "league": "NFL",
+    "kickoff": "2026-12-27T13:00:00-05:00",
+    "teamA": "Ravens",
+    "teamB": "Browns",
+    "scoreA": 16,
+    "scoreB": 20,
+    "title": "Baltimore vs Cleveland — can the Ravens spoil the Browns' playoff chase?",
+    "reason": "Cleveland are 8–6 and won the first meeting 13–10. Baltimore have lost their sack leader Mike Green for the season and two more starting defensive backs for Sunday.",
+    "swing": "If Justice Hill and Derrick Henry control early possessions and the replacement secondary keeps Harold Fannin Jr. quiet, Baltimore can flip a close game.",
+    "source": "https://www.baltimoreravens.com/news/ravens-browns-game-preview-week-16-shedeur-sanders-jakobi-lane-todd-monken",
+    "edition": "2026-12-26"
+  },
+  {
     "id": "2026-12-25-nba-sas-nyk",
     "sport": "nba",
     "league": "NBA",
