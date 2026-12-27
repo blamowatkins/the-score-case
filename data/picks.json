@@ -367,7 +367,12 @@
     "reason": "United are bottom with 11 points but created danger at Arsenal; Forest enter off a 2–1 win over Everton and have 18 points.",
     "swing": "A fit central defense or Bruno Fernandes finding space can turn United's home draw into a win.",
     "source": "https://www.premierleague.com/en/news/4803742/predicted-line-ups-for-premier-league-teams-matchweek-17",
-    "edition": "2026-12-24"
+    "edition": "2026-12-24",
+    "final": {
+      "a": 2,
+      "b": 0,
+      "source": "https://www.manutd.com/en/news/report-manchester-united-2-nottingham-forest-0-dec-2026"
+    }
   },
   {
     "id": "2026-12-27-epl-cry-ars",
