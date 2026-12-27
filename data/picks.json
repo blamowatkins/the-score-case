@@ -12,7 +12,12 @@
     "reason": "Cleveland are 8–6 and won the first meeting 13–10. Baltimore have lost their sack leader Mike Green for the season and two more starting defensive backs for Sunday.",
     "swing": "If Justice Hill and Derrick Henry control early possessions and the replacement secondary keeps Harold Fannin Jr. quiet, Baltimore can flip a close game.",
     "source": "https://www.baltimoreravens.com/news/ravens-browns-game-preview-week-16-shedeur-sanders-jakobi-lane-todd-monken",
-    "edition": "2026-12-26"
+    "edition": "2026-12-26",
+    "final": {
+      "a": 23,
+      "b": 20,
+      "source": "https://www.baltimoreravens.com/game-day/2026/reg-week16/browns-at-ravens/"
+    }
   },
   {
     "id": "2026-12-25-nba-sas-nyk",
@@ -387,7 +392,12 @@
     "reason": "Arsenal are six points clear and scored three against United, while Palace will be without Mateta.",
     "swing": "Arsenal's recent defensive problems give Palace a path to a draw if they can score first.",
     "source": "https://www.premierleague.com/en/news/4803742/predicted-line-ups-for-premier-league-teams-matchweek-17",
-    "edition": "2026-12-24"
+    "edition": "2026-12-24",
+    "final": {
+      "a": 1,
+      "b": 1,
+      "source": "https://www.premierleague.com/en/match/2645357/crystal-palace-vs-arsenal/overview"
+    }
   },
   {
     "id": "2026-12-22-nba-okc-det",
