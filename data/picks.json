@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-28-nfl-nyg-det",
+    "sport": "nfl",
+    "league": "NFL",
+    "kickoff": "2026-12-28T20:15:00-05:00",
+    "teamA": "Lions",
+    "teamB": "Giants",
+    "scoreA": 27,
+    "scoreB": 20,
+    "title": "Monday Night: Can the Giants contain Jahmyr Gibbs?",
+    "reason": "Detroit is 7–1 at home, leads the league with 52 sacks and has Gibbs at 2,031 scrimmage yards. Its run defense allows 91.5 yards per game.",
+    "swing": "If New York's Skattebo–Tracy tandem sustains drives, McCarthy gets the ball out quickly and St. Brown's rib injury limits Detroit's passing attack, the Giants could upset the Lions.",
+    "source": "https://www.detroitlions.com/news/week-16-opponent-what-the-giants-are-saying-gibbs-harbaugh-mccarthy",
+    "edition": "2026-12-28",
+    "final": null
+  },
+  {
     "id": "2026-12-27-nfl-cle-bal",
     "sport": "nfl",
     "league": "NFL",
