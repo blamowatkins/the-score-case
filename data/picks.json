@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-28-nba-cle-bos",
+    "sport": "nba",
+    "league": "NBA",
+    "kickoff": "2026-12-28T20:00:00-05:00",
+    "teamA": "Celtics",
+    "teamB": "Cavaliers",
+    "scoreA": 111,
+    "scoreB": 103,
+    "title": "Boston's 11-game streak vs Cleveland's four-game run",
+    "reason": "Boston is 23–8, has won 11 consecutive regular-season games and allows a league-low 103.9 points per game. Cleveland is on the second night of a back-to-back.",
+    "swing": "Cleveland forced 21 turnovers Sunday and its Mitchell–Harden backcourt combined for 63 points. If they generate transition and open threes, Cleveland can upset the Celtics. Game-day lineup still uncertain.",
+    "source": "https://www.nba.com/celtics/news/gamepreview-20261228-clebos",
+    "edition": "2026-12-28",
+    "final": null
+  },
+  {
     "id": "2026-12-28-nfl-nyg-det",
     "sport": "nfl",
     "league": "NFL",
