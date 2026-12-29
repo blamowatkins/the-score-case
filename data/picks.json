@@ -13,7 +13,11 @@
     "swing": "Leeds can earn a draw if their first line of pressure denies Hull comfortable progression.",
     "source": "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool",
     "edition": "2026-12-29",
-    "final": null,
+    "final": {
+      "a": 0,
+      "b": 5,
+      "source": "https://www.leedsunited.com/en/news/five-star-whites-finish-2026-with-ruthless-win-over-hull-city"
+    },
     "video": "-kXxEHTeYUU"
   },
   {
@@ -30,7 +34,11 @@
     "swing": "Maddison's fitness and Brighton's ability to attack space between the lines could tilt this either way.",
     "source": "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool",
     "edition": "2026-12-29",
-    "final": null,
+    "final": {
+      "a": 1,
+      "b": 1,
+      "source": "https://www.tottenhamhotspur.com/news/1272383/vote-for-your-player-of-the-match-spurs-1-1-brighton-premier-league-december-2026"
+    },
     "video": "-kXxEHTeYUU"
   },
   {
@@ -47,7 +55,11 @@
     "swing": "Moyes' compact home defense and set pieces could disrupt City if they cannot score early.",
     "source": "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool",
     "edition": "2026-12-29",
-    "final": null,
+    "final": {
+      "a": 0,
+      "b": 0,
+      "source": "https://www.mancity.com/news/mens/everton-v-city-29-december-2026-63934169"
+    },
     "video": "-kXxEHTeYUU"
   },
   {
