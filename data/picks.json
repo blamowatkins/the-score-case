@@ -13,7 +13,11 @@
     "swing": "Cleveland forced 21 turnovers Sunday and its Mitchell–Harden backcourt combined for 63 points. If they generate transition and open threes, Cleveland can upset the Celtics. Game-day lineup still uncertain.",
     "source": "https://www.nba.com/celtics/news/gamepreview-20261228-clebos",
     "edition": "2026-12-28",
-    "final": null
+    "final": {
+      "a": 134,
+      "b": 120,
+      "source": "https://www.nba.com/game/cle-vs-bos-0022600459"
+    }
   },
   {
     "id": "2026-12-28-nfl-nyg-det",
