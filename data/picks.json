@@ -1,5 +1,53 @@
 [
   {
+    "id": "2026-12-29-pl-hull-lee",
+    "sport": "soccer",
+    "league": "Premier League",
+    "kickoff": "2026-12-29T14:30:00-05:00",
+    "teamA": "Hull City",
+    "teamB": "Leeds",
+    "scoreA": 1,
+    "scoreB": 0,
+    "title": "Hull City vs Leeds — Matchweek 18",
+    "reason": "Hull have not lost at home and Leeds have failed to score in five of six away matches.",
+    "swing": "Leeds can earn a draw if their first line of pressure denies Hull comfortable progression.",
+    "source": "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool",
+    "edition": "2026-12-29",
+    "final": null
+  },
+  {
+    "id": "2026-12-29-pl-tot-bha",
+    "sport": "soccer",
+    "league": "Premier League",
+    "kickoff": "2026-12-29T14:30:00-05:00",
+    "teamA": "Tottenham",
+    "teamB": "Brighton",
+    "scoreA": 1,
+    "scoreB": 1,
+    "title": "Tottenham vs Brighton — Matchweek 18",
+    "reason": "Spurs are unbeaten in six home matches and have the second-lowest expected goals against; third-place Brighton have genuine attacking quality.",
+    "swing": "Maddison's fitness and Brighton's ability to attack space between the lines could tilt this either way.",
+    "source": "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool",
+    "edition": "2026-12-29",
+    "final": null
+  },
+  {
+    "id": "2026-12-29-pl-eve-mci",
+    "sport": "soccer",
+    "league": "Premier League",
+    "kickoff": "2026-12-29T15:15:00-05:00",
+    "teamA": "Everton",
+    "teamB": "Man City",
+    "scoreA": 0,
+    "scoreB": 2,
+    "title": "Everton vs Man City — Matchweek 18",
+    "reason": "City have won twice in succession; Haaland has scored in six straight league matches, and Everton have lost three in a row.",
+    "swing": "Moyes' compact home defense and set pieces could disrupt City if they cannot score early.",
+    "source": "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool",
+    "edition": "2026-12-29",
+    "final": null
+  },
+  {
     "id": "2026-12-28-nba-cle-bos",
     "sport": "nba",
     "league": "NBA",
@@ -33,7 +81,11 @@
     "swing": "If New York's Skattebo–Tracy tandem sustains drives, McCarthy gets the ball out quickly and St. Brown's rib injury limits Detroit's passing attack, the Giants could upset the Lions.",
     "source": "https://www.detroitlions.com/news/week-16-opponent-what-the-giants-are-saying-gibbs-harbaugh-mccarthy",
     "edition": "2026-12-28",
-    "final": null,
+    "final": {
+      "a": 17,
+      "b": 10,
+      "source": "https://www.nfl.com/news/giants-lions-on-monday-night-football-what-we-learned-from-detroit-s-17-10-win"
+    },
     "video": "LRrwWPIaHus"
   },
   {
