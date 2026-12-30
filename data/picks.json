@@ -14,7 +14,12 @@
     "source": "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool",
     "edition": "2026-12-30",
     "lockedAt": "2026-12-30T13:02:49.380Z",
-    "video": "6HTmmpStegg"
+    "video": "6HTmmpStegg",
+    "final": {
+      "a": 1,
+      "b": 3,
+      "source": "https://www.premierleague.com/en/match/2645366/coventry-city-vs-brentford/overview"
+    }
   },
   {
     "id": "2026-12-30-pl-cry-bou",
@@ -31,7 +36,12 @@
     "source": "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool",
     "edition": "2026-12-30",
     "lockedAt": "2026-12-30T13:02:49.380Z",
-    "video": "6HTmmpStegg"
+    "video": "6HTmmpStegg",
+    "final": {
+      "a": 0,
+      "b": 2,
+      "source": "https://www.premierleague.com/en/match/2645367/crystal-palace-vs-bournemouth/overview"
+    }
   },
   {
     "id": "2026-12-30-pl-ful-ars",
@@ -48,7 +58,12 @@
     "source": "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool",
     "edition": "2026-12-30",
     "lockedAt": "2026-12-30T13:02:49.380Z",
-    "video": "6HTmmpStegg"
+    "video": "6HTmmpStegg",
+    "final": {
+      "a": 1,
+      "b": 2,
+      "source": "https://www.premierleague.com/en/match/2645369/fulham-vs-arsenal/overview"
+    }
   },
   {
     "id": "2026-12-30-pl-mun-sun",
@@ -65,7 +80,12 @@
     "source": "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool",
     "edition": "2026-12-30",
     "lockedAt": "2026-12-30T13:02:49.380Z",
-    "video": "6HTmmpStegg"
+    "video": "6HTmmpStegg",
+    "final": {
+      "a": 2,
+      "b": 0,
+      "source": "https://www.premierleague.com/en/match/2645372/manchester-united-vs-sunderland/overview"
+    }
   },
   {
     "id": "2026-12-30-pl-new-nfo",
@@ -82,7 +102,12 @@
     "source": "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool",
     "edition": "2026-12-30",
     "lockedAt": "2026-12-30T13:02:49.380Z",
-    "video": "6HTmmpStegg"
+    "video": "6HTmmpStegg",
+    "final": {
+      "a": 2,
+      "b": 2,
+      "source": "https://www.premierleague.com/en/match/2645373/newcastle-united-vs-nottingham-forest/overview"
+    }
   },
   {
     "id": "2026-12-30-pl-avl-liv",
@@ -99,7 +124,12 @@
     "source": "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool",
     "edition": "2026-12-30",
     "lockedAt": "2026-12-30T13:02:49.380Z",
-    "video": "6HTmmpStegg"
+    "video": "6HTmmpStegg",
+    "final": {
+      "a": 2,
+      "b": 5,
+      "source": "https://www.premierleague.com/en/match/2645365/aston-villa-vs-liverpool/overview"
+    }
   },
   {
     "id": "2026-12-30-pl-ips-che",
@@ -116,7 +146,12 @@
     "source": "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool",
     "edition": "2026-12-30",
     "lockedAt": "2026-12-30T13:02:49.380Z",
-    "video": "6HTmmpStegg"
+    "video": "6HTmmpStegg",
+    "final": {
+      "a": 0,
+      "b": 4,
+      "source": "https://www.premierleague.com/en/match/2645371/ipswich-town-vs-chelsea/overview"
+    }
   },
   {
     "id": "2026-12-29-pl-hull-lee",
