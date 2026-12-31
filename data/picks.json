@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-31-nfl-bal-cin",
+    "sport": "nfl",
+    "league": "NFL",
+    "kickoff": "2026-12-31T20:15:00-05:00",
+    "teamA": "Ravens",
+    "teamB": "Bengals",
+    "scoreA": 17,
+    "scoreB": 27,
+    "title": "Can Baltimore Spoil Cincinnati's New Year's Eve Clincher?",
+    "reason": "Cincinnati's league-leading passing attack faces a depleted Baltimore secondary; win clinches AFC North.",
+    "swing": "Baltimore's balanced rushing attack, sustained drives and a turnover could keep the rivalry close.",
+    "source": "https://www.nfl.com/news/ravens-vs-bengals-three-must-know-storylines-for-thursday-s-week-17-prime-time-game",
+    "edition": "2026-12-31",
+    "lockedAt": "2026-12-31T17:02:10.429Z"
+  },
+  {
     "id": "2027-01-01-pl-lee-eve",
     "sport": "soccer",
     "league": "Premier League",
