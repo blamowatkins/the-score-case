@@ -36,7 +36,12 @@
     "source": "https://www.premierleague.com/en/news/4713230",
     "edition": "2026-12-31",
     "lockedAt": "2026-12-31T12:57:48.850Z",
-    "video": "sPTXbao4l8E"
+    "video": "sPTXbao4l8E",
+    "final": {
+      "a": 3,
+      "b": 1,
+      "source": "https://www.leedsunited.com/en/news/full-time-report-as-leeds-united-blow-everton-away-in-stellar-first-half"
+    }
   },
   {
     "id": "2027-01-02-pl-bha-mun",
