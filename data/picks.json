@@ -12,7 +12,8 @@
     "reason": "Phoenix have won eight of ten and both prior meetings this season.",
     "swing": "Sacramento can stay close by winning non-Booker minutes, protecting the ball and denying second chances.",
     "source": "https://www.nba.com/suns/news/01-02-2027-suns-vs-kings-game-preview",
-    "edition": "2027-01-02"
+    "edition": "2027-01-02",
+    "video": "j7BIgSvVVTM"
   },
   {
     "id": "2026-12-31-nfl-bal-cin",
@@ -73,7 +74,12 @@
     "source": "https://www.premierleague.com/en/news/4713230",
     "edition": "2026-12-31",
     "lockedAt": "2026-12-31T12:57:48.850Z",
-    "video": "sPTXbao4l8E"
+    "video": "sPTXbao4l8E",
+    "final": {
+      "a": 4,
+      "b": 2,
+      "source": "https://www.manutd.com/en/matches/mens-team/fixtures?addToCalendar=1"
+    }
   },
   {
     "id": "2027-01-02-pl-ars-ips",
