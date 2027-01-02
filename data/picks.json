@@ -96,7 +96,12 @@
     "source": "https://www.premierleague.com/en/news/4713230",
     "edition": "2026-12-31",
     "lockedAt": "2026-12-31T12:57:48.850Z",
-    "video": "sPTXbao4l8E"
+    "video": "sPTXbao4l8E",
+    "final": {
+      "a": 2,
+      "b": 0,
+      "source": "https://www.premierleague.com/en/match/2645376/arsenal-vs-ipswich-town/overview"
+    }
   },
   {
     "id": "2027-01-02-pl-bre-cry",
@@ -113,7 +118,12 @@
     "source": "https://www.premierleague.com/en/news/4713230",
     "edition": "2026-12-31",
     "lockedAt": "2026-12-31T12:57:48.850Z",
-    "video": "sPTXbao4l8E"
+    "video": "sPTXbao4l8E",
+    "final": {
+      "a": 4,
+      "b": 4,
+      "source": "https://www.premierleague.com/en/match/2645377/brentford-vs-crystal-palace/overview"
+    }
   },
   {
     "id": "2027-01-02-pl-liv-cov",
@@ -130,7 +140,12 @@
     "source": "https://www.premierleague.com/en/news/4713230",
     "edition": "2026-12-31",
     "lockedAt": "2026-12-31T12:57:48.850Z",
-    "video": "sPTXbao4l8E"
+    "video": "sPTXbao4l8E",
+    "final": {
+      "a": 2,
+      "b": 1,
+      "source": "https://www.premierleague.com/en/match/2645381/liverpool-vs-coventry-city/overview"
+    }
   },
   {
     "id": "2027-01-02-pl-nfo-ful",
@@ -147,7 +162,12 @@
     "source": "https://www.premierleague.com/en/news/4713230",
     "edition": "2026-12-31",
     "lockedAt": "2026-12-31T12:57:48.850Z",
-    "video": "sPTXbao4l8E"
+    "video": "sPTXbao4l8E",
+    "final": {
+      "a": 1,
+      "b": 0,
+      "source": "https://www.premierleague.com/en/match/2645383/nottingham-forest-vs-fulham/overview"
+    }
   },
   {
     "id": "2027-01-02-pl-sun-hul",
@@ -164,7 +184,12 @@
     "source": "https://www.premierleague.com/en/news/4713230",
     "edition": "2026-12-31",
     "lockedAt": "2026-12-31T12:57:48.850Z",
-    "video": "sPTXbao4l8E"
+    "video": "sPTXbao4l8E",
+    "final": {
+      "a": 0,
+      "b": 1,
+      "source": "https://www.premierleague.com/en/match/2645384/sunderland-vs-hull-city/overview"
+    }
   },
   {
     "id": "2027-01-02-pl-bou-avl",
